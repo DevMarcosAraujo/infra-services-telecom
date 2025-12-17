@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Efeito Visual</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <canvas id="canvas"></canvas>
+  </div>
+<header>
+  <div class="interface">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <a href="#">
+        <img src="images/DevOps_Logo.png" alt="Logo">
+      </a>
+    </div>
+
+    <!-- MENU DESKTOP -->
+    <nav class="menu-desktop">
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Sobre</a></li>
+        <li><a href="#">Especialidade</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+      </ul>
+    </nav>
+
+    <!-- BOTÃO CONTATO (DESKTOP) -->
+    <div class="btn-contato">
+      <a href="#"><button>Contato</button></a>
+    </div>
+
+    <!-- BOTÃO MENU MOBILE -->
+    <div class="btn-menu-mobile" id="btnMenu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </div>
+
+  <!-- OVERLAY (COM BOTÃO FECHAR DENTRO) -->
+  <div class="overlay-menu" id="overlayMenu">
+    
+  </div>
+  <button class="btn-close" id="btnClose">✕</button>
+
+  <!-- MENU MOBILE -->
+  <nav class="menu-mobile" id="menuMobile">
+    <ul>
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#">Sobre</a></li>
+      <li><a href="#">Especialidade</a></li>
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+</header>
+<main>
+  <section class="hero-section">
+    <div class="interface hero-flex">
+
+      <div class="hero-text">
+        <h1>Conectando você ao futuro</h1>
+        <p>
+            Soluções em telecomunicações com performance, 
+            estabilidade e suporte de qualidade.
+        </p>
+        <a href="#" class="btn-hero">Saiba mais</a>
+      </div>
+
+      <div class="hero-image">
+        <img src="images/hero-internet.png" alt="Internet rápida">
+      </div>
+
+    </div>
+  </section>
+  
+<!-- SEÇÃO DE LUZES -->
+ <section class="telecom-light-section">
+  <div class="interface telecom-light-container">
+
+    <!-- BLOCO ESQUERDO -->
+    <div class="telecom-item">
+      <img src="images/telecom-rede.png" alt="Infraestrutura de Rede">
+
+      <h3>Infraestrutura de Redes</h3>
+      <p>
+        Implantação e manutenção de redes estruturadas, garantindo
+        estabilidade, segurança e alto desempenho para residências
+        e empresas.
+      </p>
+    </div>
+
+    <!-- LUZ DIVISÓRIA -->
+    <div class="telecom-light-divider"></div>
+
+    <!-- BLOCO DIREITO -->
+    <div class="telecom-item">
+      <img src="images/telecom-suporte.png" alt="Suporte Técnico Telecom">
+
+      <h3>Suporte Técnico Especializado</h3>
+      <p>
+        Atendimento técnico ágil e eficiente, com monitoramento,
+        diagnóstico e soluções rápidas para manter sua conexão
+        sempre ativa.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="especialidades-section">
+  <div class="interface">
+
+    <h2 class="title">Nossas <span>Especialidades</span></h2>
+
+    <div class="especialidades-container">
+
+      <div class="especialidade">
+        <img src="images/icone-fibra.png" alt="Fibra Óptica">
+        <h3>Fibra Óptica</h3>
+        <p>
+          Implantação, manutenção e testes em redes de fibra óptica,
+          garantindo alta performance e estabilidade.
+        </p>
+      </div>
+
+      <div class="especialidade">
+        <img src="images/icone-redes.png" alt="Redes Estruturadas">
+        <h3>Redes Estruturadas</h3>
+        <p>
+          Planejamento e organização de redes cabeadas e wireless
+          para ambientes residenciais e corporativos.
+        </p>
+      </div>
+
+      <div class="especialidade">
+        <img src="images/icone-wifi.png" alt="Wi-Fi Profissional">
+        <h3>Wi-Fi Profissional</h3>
+        <p>
+          Configuração e otimização de Wi-Fi para melhor cobertura,
+          segurança e desempenho.
+        </p>
+      </div>
+
+      <div class="especialidade">
+        <img src="images/icone-suporte.png" alt="Suporte Técnico">
+        <h3>Suporte Técnico</h3>
+        <p>
+          Atendimento especializado, diagnóstico rápido e soluções
+          eficientes para manter sua conexão sempre ativa.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="projetos-section" id="projetos">
+  <div class="interface">
+
+    <h2 class="title">Nossos <span>Projetos</span></h2>
+
+    <div class="projetos-container">
+
+      <!-- PROJETO 1 -->
+      <div class="projeto-card">
+        <div class="projeto-img">
+          <img src="img/rede-fibra-optica.png" alt="Projeto Fibra Óptica">
+        </div>
+        <div class="projeto-info">
+          <h3>Rede de Fibra Óptica</h3>
+          <p>
+            Implantação completa de rede FTTH com alta disponibilidade
+            e performance para ambientes corporativos.
+          </p>
+        </div>
+      </div>
+
+      <!-- PROJETO 2 -->
+      <div class="projeto-card">
+        <div class="projeto-img">
+          <img src="img/wi-fi.png" alt="Projeto Wi-Fi">
+        </div>
+        <div class="projeto-info">
+          <h3>Wi-Fi Empresarial</h3>
+          <p>
+            Estruturação de rede Wi-Fi profissional com cobertura total
+            e controle de acesso.
+          </p>
+        </div>
+      </div>
+
+      <!-- PROJETO 3 -->
+      <div class="projeto-card">
+        <div class="projeto-img">
+          <img src="img/rede-estruturada.png" alt="Redes Estruturadas">
+        </div>
+        <div class="projeto-info">
+          <h3>Rede Estruturada</h3>
+          <p>
+            Organização e certificação de cabeamento estruturado
+            seguindo padrões técnicos.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+</main>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

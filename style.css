@@ -1,0 +1,609 @@
+body{
+  margin: 0;
+  padding-top: 120px; /* altura do header */
+  min-height: 100vh;
+  background: linear-gradient(45deg, #000000, #383801);
+  background-size: 400% 400%;
+  animation: bgMove 8s ease infinite;
+  overflow-x: hidden;
+}
+
+.container {
+  position: fixed;
+  inset: 0;
+  z-index: -1; /* canvas fica atrás de tudo */
+}
+
+
+canvas {
+  width: 100%;
+  height: 100%;
+}
+
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+h1 {
+  color: white;
+  font-size: 3rem;
+  text-shadow: 0 0 10px #fff;
+}
+
+/* Espaçamento para âncoras com header fixo */
+section{
+  scroll-margin-top: 120px;
+}
+
+/* Additional styles from style.css */
+
+
+ .interface {
+    max-width: 1289px;
+        margin: 0 auto;
+    }
+    .flex {
+        display: flex;
+    
+    }
+    .btn-contato button {
+        padding: 10px 40px;
+        font-size: 18px;
+        font-weight: 700;
+        background-color: #f8b6b6;
+        border: 0;
+        border-radius: 30px;
+    cursor: pointer;
+    transition: .2s;
+    
+    }  
+     h2.title{
+    color: #234ac9;
+    font-size: 38px;
+    text-align: center;
+    }
+    h2.title span{
+        color: #fd8231;
+    }
+
+    button:hover, form .btn-enviar input:hover{
+    box-shadow: 0px 0px 8px #fdf926;
+    transform: scale(1.05);
+    }
+
+    .logo img, .line-footer .logo-footer img{
+        width: 160px;  
+        height: auto;   
+        display: block;
+    }
+
+/* Header Styles */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 0;
+    z-index: 9999; /* FORÇA o menu ficar acima de tudo */
+}
+
+
+header.scrolled {
+    background: rgba(0, 0, 0, 0.85);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+
+    header .interface{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+    }
+
+    header a{
+        color: #7d7d7d;
+        text-decoration: none;
+        display: inline-block;
+        transition: .2s;
+
+    }
+
+    header a:hover{
+        color:#c9c8c4;
+        transform: scale(1.05);
+    } 
+    
+    header nav ul{
+        list-style: none;
+        
+    }
+    header nav ul li{
+        display: inline-block;
+        margin-left:40px;
+        font-size: 18px;
+    }
+/* End of additional styles */
+
+/* HERO SECTION */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 100px 4% 60px;
+}
+
+.hero-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* TEXTO */
+.hero-text {
+  max-width: 520px;
+  color: #fff;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  color: #f1f1f1;
+  margin-bottom: 30px;
+}
+
+/* BOTÃO */
+.btn-hero {
+  display: inline-block;
+  padding: 14px 40px;
+  background: #5df162;
+  color: #000;
+  font-weight: 700;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: .3s ease;
+}
+
+.btn-hero:hover {
+  box-shadow: 0 0 15px #5df162;
+  transform: scale(1.05);
+}
+
+/* IMAGEM */
+.hero-image img {
+  width: 480px;
+  max-width: 100%;
+  animation: slideImage 6s ease-in-out infinite alternate;
+}
+
+/* ANIMAÇÃO */
+@keyframes slideImage {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(40px);
+  }
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .hero-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 36px;
+  }
+
+  .hero-image img {
+    width: 100%;
+  }
+}
+/* FIM DA SEÇÃO HERO * /
+
+/* SEÇÃO COM DIVISÃO DE LUZ */
+/* SEÇÃO TELECOM COM LUZ */
+.telecom-light-section{
+  padding: 120px 4%;
+}
+
+.telecom-light-container{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  gap: 60px;
+}
+
+/* ITENS */
+.telecom-item{
+  width: 40%;
+  text-align: center;
+  color: #fff;
+}
+
+.telecom-item img{
+  width: 160px;
+  margin-bottom: 20px;
+  animation: floatImage 4s ease-in-out infinite;
+}
+
+@keyframes floatImage{
+  0%{ transform: translateY(0); }
+  50%{ transform: translateY(-12px); }
+  100%{ transform: translateY(0); }
+}
+
+.telecom-item h3{
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #5df162;
+}
+
+.telecom-item p{
+  font-size: 17px;
+  line-height: 1.7;
+  color: #eaeaea;
+}
+
+/* DIVISOR DE LUZ */
+.telecom-light-divider{
+  width: 4px;
+  height: 280px;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    #5df162,
+    transparent
+  );
+  box-shadow:
+    0 0 20px #5df162,
+    0 0 40px rgba(93,241,98,.6);
+  animation: glowPulse 3s infinite ease-in-out;
+}
+
+/* ANIMAÇÃO DA LUZ */
+@keyframes glowPulse{
+  0%{
+    opacity: .6;
+    box-shadow: 0 0 10px #5df162;
+  }
+  50%{
+    opacity: 1;
+    box-shadow: 0 0 40px #5df162;
+  }
+  100%{
+    opacity: .6;
+    box-shadow: 0 0 10px #5df162;
+  }
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px){
+  .telecom-light-container{
+    flex-direction: column;
+  }
+
+  .telecom-item{
+    width: 100%;
+  }
+
+  .telecom-light-divider{
+    width: 220px;
+    height: 3px;
+    background: linear-gradient(
+      to right,
+      transparent,
+      #5df162,
+      transparent
+    );
+  }
+}
+/* FIM DA SEÇÃO COM DIVISÃO DE LUZ */
+
+/* ESPECIALIDADES */
+.especialidades-section{
+  padding: 120px 4%;
+  text-align: center;
+}
+
+.especialidades-container{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+  margin-top: 60px;
+}
+
+.especialidade{
+  background: rgba(0,0,0,.25);
+  backdrop-filter: blur(6px);
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,.35);
+  transition: .4s ease;
+  color: #fff;
+}
+
+.especialidade:hover{
+  transform: translateY(-12px) scale(1.05);
+  box-shadow: 0 30px 60px rgba(0,0,0,.5);
+}
+
+.especialidade img{
+  width: 80px;
+  margin-bottom: 20px;
+  animation: floatIcon 4s ease-in-out infinite;
+}
+
+.especialidade h3{
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #5df162;
+}
+
+.especialidade p{
+  font-size: 15px;
+  line-height: 1.6;
+  color: #eaeaea;
+}
+
+/* reutiliza animação */
+@keyframes floatIcon{
+  0%{ transform: translateY(0); }
+  50%{ transform: translateY(-10px); }
+  100%{ transform: translateY(0); }
+}
+
+/* PROJETOS */
+.projetos-section{
+  padding: 120px 4%;
+  position: relative;
+}
+
+.projetos-container{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 50px;
+  margin-top: 60px;
+}
+
+.projeto-card{
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px rgba(0,0,0,.45);
+  cursor: pointer;
+  transition: .5s;
+}
+
+.projeto-card:hover{
+  transform: scale(1.05);
+}
+
+/* IMAGEM */
+.projeto-img img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .6s;
+}
+
+.projeto-card:hover img{
+  transform: scale(1.15);
+  filter: brightness(0.4);
+}
+
+/* INFO */
+.projeto-info{
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  text-align: center;
+  opacity: 0;
+  transition: .6s;
+}
+
+.projeto-card:hover .projeto-info{
+  opacity: 1;
+}
+
+.projeto-info h3{
+  font-size: 26px;
+  color: #5df162;
+  margin-bottom: 12px;
+}
+
+.projeto-info p{
+  font-size: 15px;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* EFEITO DE LUZ */
+.projeto-card::after{
+  content: '';
+  position: absolute;
+  top: -100%;
+  left: -100%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(93,241,98,.35),
+    transparent
+  );
+  transform: rotate(25deg);
+  transition: .6s;
+}
+
+.projeto-card:hover::after{
+  top: 100%;
+  left: 100%;
+}
+
+/* ===========================
+   MENU MOBILE - RESPONSIVO
+=========================== */
+
+/* BOTÃO FECHAR */
+.btn-close{
+  position: fixed;
+  top: 25px;
+  right: 25px;
+  font-size: 34px;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  display: none;
+  z-index: 10001;
+}
+
+/* MOSTRA O X APENAS QUANDO OVERLAY ATIVO */
+.overlay-menu.active .btn-close{
+  display: block;
+}
+.overlay-menu {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.7);
+  opacity: 0;
+  pointer-events: none;
+  transition: .3s;
+  z-index: 998; /* ABAIXO do botão fechar */
+}
+
+
+/* BOTÃO HAMBÚRGUER */
+.btn-menu-mobile {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.btn-menu-mobile span {
+  width: 28px;
+  height: 3px;
+  background: #fff;
+  border-radius: 3px;
+  transition: .3s;
+}
+
+.btn-close{
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  font-size: 36px;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  z-index: 10001; /* ACIMA DE TUDO */
+  display: none;
+}
+
+/* MENU MOBILE */
+.menu-mobile{
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 75%;
+  height: 100vh;
+  background: rgba(0,0,0,.95);
+  padding-top: 100px;
+  transition: .4s ease;
+  z-index: 999; /* abaixo do botão fechar */
+}
+
+.menu-mobile ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column; /* UM ABAIXO DO OUTRO */
+  gap: 25px;
+  margin-top: 80px;
+  text-align: left;
+}
+.menu-mobile ul li {
+  margin: 25px 0;
+}
+
+.menu-mobile ul li a {
+  color: #fff;
+  font-size: 22px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: .3s;
+}
+
+
+/* OVERLAY */
+.overlay-menu {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.6);
+  opacity: 0;
+  pointer-events: none;
+  transition: .3s;
+  z-index: 997;
+}
+
+/* MENU ABERTO */
+.menu-mobile.active {
+  right: 0;
+}
+
+.overlay-menu.active {
+  opacity: 1;
+  pointer-events: all;
+}
+.menu-mobile ul li a:hover {
+  color: #5df162;
+}
+/* MENU ABERTO */
+.menu-mobile.active {
+  right: 0;
+}
+
+/* MOSTRA O BOTÃO FECHAR */
+.overlay-menu.active ~ .btn-close{
+  display: block;
+}
+
+/* ===========================
+   RESPONSIVO
+=========================== */
+@media (max-width: 900px) {
+
+  /* ESCONDE MENU DESKTOP */
+  .menu-desktop {
+    display: none;
+  }
+
+  /* ESCONDE BOTÃO CONTATO */
+  .btn-contato {
+    display: none;
+  }
+
+  /* MOSTRA BOTÃO MOBILE */
+  .btn-menu-mobile {
+    display: flex;
+  }
+
+}
