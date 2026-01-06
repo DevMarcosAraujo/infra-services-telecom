@@ -32,7 +32,7 @@ function InternetPlans() {
     {
       name: 'Ultra',
       speed: '300',
-      price: '149,90',
+      price: '179,90',
       features: [
         'Kit de Instalação a Combinar',
         'Wi-Fi 6 Premium',
