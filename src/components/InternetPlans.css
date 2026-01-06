@@ -1,0 +1,344 @@
+.internet-plans-section {
+  padding: 60px 4%;
+  background: linear-gradient(135deg, #0a0f1e 0%, #1a1f35 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.internet-plans-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background:
+    radial-gradient(circle at 20% 50%, rgba(0, 150, 255, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 50%, rgba(0, 255, 150, 0.1) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.plans-header {
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.plans-tag {
+  display: inline-block;
+  padding: 6px 16px;
+  background: rgba(0, 150, 255, 0.1);
+  border: 1px solid rgba(0, 150, 255, 0.3);
+  border-radius: 50px;
+  color: #00d4ff;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.plans-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #00d4ff 0%, #00ff88 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.plans-subtitle {
+  font-size: 16px;
+  color: #a0a0a0;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.plan-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 30px 20px;
+  text-align: center;
+  position: relative;
+  transition: all 0.4s ease;
+  backdrop-filter: blur(10px);
+}
+
+.plan-card:hover {
+  transform: translateY(-10px);
+  border-color: rgba(0, 212, 255, 0.5);
+  box-shadow: 0 20px 60px rgba(0, 212, 255, 0.2);
+}
+
+.plan-card.popular {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.1) 0%, rgba(0, 255, 136, 0.1) 100%);
+  border: 2px solid #00d4ff;
+  transform: scale(1.05);
+}
+
+.plan-card.popular:hover {
+  transform: scale(1.05) translateY(-10px);
+}
+
+.popular-badge {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, #00d4ff 0%, #00ff88 100%);
+  color: #0a0f1e;
+  padding: 6px 20px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.plan-icon {
+  font-size: 36px;
+  margin-bottom: 15px;
+  filter: drop-shadow(0 0 20px rgba(0, 212, 255, 0.5));
+}
+
+.plan-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.plan-speed {
+  margin-bottom: 15px;
+}
+
+.speed-number {
+  font-size: 56px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #00d4ff 0%, #00ff88 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+
+.speed-unit {
+  display: block;
+  font-size: 16px;
+  color: #a0a0a0;
+  margin-top: 4px;
+}
+
+.plan-price {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 4px;
+}
+
+.currency {
+  font-size: 16px;
+  color: #00d4ff;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.price-number {
+  font-size: 36px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1;
+}
+
+.period {
+  font-size: 14px;
+  color: #a0a0a0;
+  margin-top: 4px;
+}
+
+.plan-features {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  text-align: left;
+}
+
+.plan-features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #d0d0d0;
+  font-size: 14px;
+  margin-bottom: 10px;
+  padding: 6px 0;
+}
+
+.check-icon {
+  width: 18px;
+  height: 18px;
+  color: #00ff88;
+  flex-shrink: 0;
+}
+
+.plan-button {
+  width: 100%;
+  padding: 14px 24px;
+  background: linear-gradient(90deg, #00d4ff 0%, #00ff88 100%);
+  border: none;
+  border-radius: 50px;
+  color: #0a0f1e;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.plan-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(0, 212, 255, 0.4);
+}
+
+.plan-card.popular .plan-button {
+  box-shadow: 0 10px 30px rgba(0, 212, 255, 0.3);
+}
+
+.plans-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.info-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.info-card:hover {
+  border-color: rgba(0, 212, 255, 0.3);
+  transform: translateY(-5px);
+}
+
+.info-icon {
+  font-size: 32px;
+  margin-bottom: 12px;
+  filter: drop-shadow(0 0 15px rgba(0, 212, 255, 0.3));
+}
+
+.info-card h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.info-card p {
+  font-size: 13px;
+  color: #a0a0a0;
+  line-height: 1.5;
+}
+
+/* Responsividade */
+@media (max-width: 1024px) {
+  .plans-title {
+    font-size: 32px;
+  }
+
+  .plans-grid {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+
+  .plan-card.popular {
+    transform: scale(1);
+  }
+
+  .plan-card.popular:hover {
+    transform: translateY(-10px);
+  }
+}
+
+@media (max-width: 768px) {
+  .internet-plans-section {
+    padding: 50px 4%;
+  }
+
+  .plans-title {
+    font-size: 28px;
+  }
+
+  .plans-subtitle {
+    font-size: 15px;
+  }
+
+  .plans-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .plan-card {
+    padding: 25px 18px;
+  }
+
+  .speed-number {
+    font-size: 48px;
+  }
+
+  .price-number {
+    font-size: 32px;
+  }
+
+  .plans-info {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .plans-title {
+    font-size: 24px;
+  }
+
+  .plans-tag {
+    font-size: 11px;
+    padding: 5px 12px;
+  }
+
+  .plan-icon {
+    font-size: 32px;
+  }
+
+  .speed-number {
+    font-size: 42px;
+  }
+
+  .price-number {
+    font-size: 28px;
+  }
+}
