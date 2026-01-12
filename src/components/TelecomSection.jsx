@@ -94,10 +94,18 @@ function TelecomSection() {
                 required
               >
                 <option value="">Selecione o serviço</option>
+                <option value="Construção FTTH">Construção FTTH</option>
+                <option value="Criação de Projetos">Criação de Projetos</option>
+                <option value="Vendas de Planos Rurais">Vendas de Planos Rurais</option>
+                <option value="CFTV">CFTV (Circuito Fechado de TV)</option>
+                <option value="Implantação de Postes">Implantação de Postes</option>
+                <option value="Serviços Elétricos">Serviços Elétricos</option>
+                <option value="Automação">Automação</option>
                 <option value="Fibra Óptica">Fibra Óptica</option>
                 <option value="Redes Estruturadas">Redes Estruturadas</option>
                 <option value="Wi-Fi Profissional">Wi-Fi Profissional</option>
                 <option value="Suporte Técnico">Suporte Técnico</option>
+                <option value="Outros">Outros</option>
               </select>
             </div>
             <div className="form-group">

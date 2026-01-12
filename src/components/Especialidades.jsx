@@ -21,6 +21,16 @@ function Especialidades() {
       icon: '/CabeamentoEstruturado.jpg',
       title: 'Suporte Técnico',
       description: 'Atendimento especializado, diagnóstico rápido e soluções eficientes para manter sua conexão sempre ativa.'
+    },
+    {
+      icon: '/cftv-seguranca.svg',
+      title: 'CFTV e Segurança',
+      description: 'Instalação e configuração de sistemas de monitoramento com câmeras de alta resolução e acesso remoto.'
+    },
+    {
+      icon: '/servicos-eletricos.svg',
+      title: 'Serviços Elétricos',
+      description: 'Instalações elétricas especializadas para infraestrutura de telecomunicações e redes.'
     }
   ]
 

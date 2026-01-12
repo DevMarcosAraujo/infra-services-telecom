@@ -7,6 +7,7 @@ import TelecomSection from './components/TelecomSection'
 import Especialidades from './components/Especialidades'
 import Projetos from './components/Projetos'
 import WhatsAppButton from './components/WhatsAppButton'
+import ScrollToTop from './components/ScrollToTop'
 
 function App() {
   const [scrolled, setScrolled] = useState(false)
@@ -28,6 +29,7 @@ function App() {
       <Especialidades />
       <Projetos />
       <WhatsAppButton />
+      <ScrollToTop />
     </div>
   )
 }

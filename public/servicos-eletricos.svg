@@ -1,0 +1,115 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient circle -->
+  <circle cx="100" cy="100" r="90" fill="url(#gradElec1)" opacity="0.15"/>
+
+  <!-- Main electrical panel -->
+  <rect x="60" y="50" width="80" height="100" rx="6" fill="url(#gradElec2)" stroke="#00d4ff" stroke-width="2"/>
+
+  <!-- Panel details -->
+  <rect x="70" y="60" width="60" height="8" rx="2" fill="#00d4ff" opacity="0.3"/>
+
+  <!-- Circuit breakers -->
+  <g>
+    <!-- Row 1 -->
+    <rect x="75" y="80" width="20" height="15" rx="2" fill="url(#gradElec3)" stroke="#00ff88" stroke-width="1"/>
+    <rect x="105" y="80" width="20" height="15" rx="2" fill="url(#gradElec3)" stroke="#00ff88" stroke-width="1"/>
+
+    <!-- Row 2 -->
+    <rect x="75" y="100" width="20" height="15" rx="2" fill="url(#gradElec3)" stroke="#00d4ff" stroke-width="1"/>
+    <rect x="105" y="100" width="20" height="15" rx="2" fill="url(#gradElec3)" stroke="#00d4ff" stroke-width="1"/>
+
+    <!-- Row 3 -->
+    <rect x="75" y="120" width="20" height="15" rx="2" fill="url(#gradElec3)" stroke="#667eea" stroke-width="1"/>
+    <rect x="105" y="120" width="20" height="15" rx="2" fill="url(#gradElec3)" stroke="#667eea" stroke-width="1"/>
+  </g>
+
+  <!-- Power indicator LEDs -->
+  <circle cx="82" cy="87" r="2" fill="#00ff88">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="112" cy="87" r="2" fill="#00ff88">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1s" begin="0.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="82" cy="107" r="2" fill="#00d4ff">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1s" begin="0.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="112" cy="107" r="2" fill="#00d4ff">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1s" begin="0.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Lightning bolt (main symbol) -->
+  <g transform="translate(85, 30)">
+    <path d="M 15 0 L 5 15 L 12 15 L 8 30 L 22 10 L 15 10 Z"
+          fill="url(#gradElec4)" stroke="#ffdd00" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="scale"
+                        values="1;1.1;1" dur="2s" repeatCount="indefinite"
+                        additive="sum" />
+    </path>
+  </g>
+
+  <!-- Electrical wires -->
+  <g opacity="0.6">
+    <path d="M 60 70 Q 40 70 30 85" stroke="#00d4ff" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M 60 90 Q 35 95 25 110" stroke="#00ff88" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M 140 70 Q 160 70 170 85" stroke="#00d4ff" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M 140 90 Q 165 95 175 110" stroke="#667eea" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Wire connection points -->
+  <circle cx="30" cy="85" r="3" fill="#00d4ff"/>
+  <circle cx="25" cy="110" r="3" fill="#00ff88"/>
+  <circle cx="170" cy="85" r="3" fill="#00d4ff"/>
+  <circle cx="175" cy="110" r="3" fill="#667eea"/>
+
+  <!-- Voltage meter -->
+  <g transform="translate(145, 115)">
+    <circle cx="15" cy="15" r="18" fill="url(#gradElec5)" stroke="#00d4ff" stroke-width="2"/>
+    <circle cx="15" cy="15" r="12" fill="#0a0f1e" opacity="0.7"/>
+    <text x="15" y="18" font-family="Arial" font-size="10" fill="#00d4ff" text-anchor="middle" font-weight="bold">V</text>
+    <path d="M 15 15 L 20 10" stroke="#00ff88" stroke-width="2" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate"
+                        values="0 15 15;30 15 15;0 15 15" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Energy waves -->
+  <g opacity="0.4">
+    <circle cx="100" cy="100" r="50" stroke="#ffdd00" stroke-width="1" fill="none">
+      <animate attributeName="r" values="50;55;50" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.1;0.4" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="100" cy="100" r="60" stroke="#00d4ff" stroke-width="1" fill="none">
+      <animate attributeName="r" values="60;65;60" dur="2s" begin="0.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.1;0.4" dur="2s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="gradElec1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffdd00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:1" />
+    </linearGradient>
+
+    <linearGradient id="gradElec2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a3a5a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a2a4a;stop-opacity:1" />
+    </linearGradient>
+
+    <linearGradient id="gradElec3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3a4a6a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2a3a5a;stop-opacity:1" />
+    </linearGradient>
+
+    <linearGradient id="gradElec4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffdd00;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ffa500;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff6600;stop-opacity:1" />
+    </linearGradient>
+
+    <radialGradient id="gradElec5" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#3a4a6a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a2a4a;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+</svg>
